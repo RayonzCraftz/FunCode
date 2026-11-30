@@ -1,0 +1,165 @@
+/* ===== Warna dan font ===== */
+:root {
+  color-scheme: light;
+  --bg: #EAF4FF;
+  --card: #fff;
+  --ink: #1B2A4A;
+  --muted: #4A5A7A;
+  --blue: #1F6FE0;
+  --soft: #DCEBFF;
+  --yellow: #FFC93C;
+  --navy: #1B2A4A;
+  --font-judul: 'Baloo 2', 'Trebuchet MS', sans-serif;
+  --font-isi: Nunito, 'Segoe UI', Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-isi);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+section { padding: 48px 0; }
+
+h1, h2, h3 { font-family: var(--font-judul); line-height: 1.1; margin: 0; }
+h1 { font-size: clamp(38px, 6vw, 60px); font-weight: 800; }
+h2 { font-size: clamp(30px, 4.5vw, 42px); font-weight: 800; margin-bottom: 12px; }
+h3 { font-size: 24px; font-weight: 700; margin-bottom: 6px; }
+p { margin: 0 0 12px; }
+
+/* ===== Bagian atas ===== */
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 24px 0 0;
+}
+.code-logo{
+    color: rgb(255, 204, 0);
+}
+.logo { font-family: var(--font-judul); font-weight: 800; font-size: 32px; color: var(--blue); }
+.info { display: flex; gap: 10px; flex-wrap: wrap; }
+.pill {
+  background: #fff;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-weight: 700;
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ===== Tombol ===== */
+.btn {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--navy);
+  font-family: var(--font-judul);
+  font-weight: 800;
+  font-size: 22px;
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 14px 40px;
+  min-height: 52px;
+  box-shadow: 0 6px 0 #D9A400;
+}
+.btn:hover { filter: brightness(1.05); }
+
+/* ===== Kartu dan grid ===== */
+.grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.grid.atas { margin-top: 24px; }
+.card { background: var(--card); border-radius: 28px; padding: 24px; }
+
+/* ===== Hero ===== */
+.hero {
+  display: grid;
+  gap: 40px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: center;
+  padding: 32px 0 8px;
+}
+.hero p { font-size: 20px; max-width: 520px; margin: 16px 0 20px; }
+
+.pickbox { border-radius: 32px; box-shadow: 0 8px 24px rgba(31, 111, 224, .15); }
+.chars { display: flex; gap: 16px; margin: 16px 0; }
+.pick {
+  flex: 1;
+  border-radius: 24px;
+  padding: 16px;
+  text-align: center;
+  border: 4px solid transparent;
+  font-weight: 700;
+  cursor: pointer;
+}
+.pick svg { display: block; margin: 0 auto 6px; }
+.pick.raka { background: var(--soft); border-color: var(--blue); }
+.pick.sari { background: #FFF1C9; }
+.catatan { color: var(--muted); font-size: 16px; margin: 0; }
+
+/* ===== Pilih jalur ===== */
+.jalur { padding-top: 24px; }
+.judul-kecil { font-size: 28px; }
+.way { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.way .card { padding: 22px 24px; cursor: pointer; }
+.way .card.saran { border: 4px solid var(--yellow); }
+.way b { display: block; font-family: var(--font-judul); font-weight: 800; font-size: 32px; color: var(--blue); }
+.tag {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: 999px;
+  padding: 2px 14px;
+  margin-bottom: 6px;
+}
+
+/* ===== About dan keunggulan ===== */
+.teks { max-width: 680px; }
+.num {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  background: var(--yellow);
+  color: var(--navy);
+  font-family: var(--font-judul);
+  font-weight: 800;
+  font-size: 26px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 12px;
+}
+.ico {
+  width: 52px; height: 52px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  font-family: 'Courier New', monospace;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+/* ===== Untuk orang tua ===== */
+.parent { background: var(--blue); color: #fff; border-radius: 36px; padding: 40px 32px; }
+.parent h2 { color: #fff; }
+.parent .card { background: rgba(255, 255, 255, .16); color: #fff; }
+.parent .btn { margin-top: 16px; }
+.lead { max-width: 680px; font-size: 20px; }
+
+/* ===== Footer ===== */
+footer { background: var(--navy); color: #EAF4FF; padding: 40px 0; margin-top: 24px; }
+footer a { color: #FFD84A; }
+.footer-isi { display: flex; gap: 24px; flex-wrap: wrap; justify-content: space-between; align-items: center; }
+.footer-logo { font-family: var(--font-judul); font-weight: 800; font-size: 28px; color: #FFD84A; }
+.footer-ket, .copy { color: #A9B8D6; }
+.copy { font-size: 15px; }

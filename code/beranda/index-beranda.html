@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Funcode - Belajar Coding Seru</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700&display=swap">
+  <link rel="stylesheet" href="index-beranda.css">
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- Bagian atas: logo, level, bintang -->
+    <div class="top">
+      <div class="logo">Fun<span class="code-logo">code</span></div>
+      <div class="info">
+        <span class="pill">Level 1</span>
+        <span class="pill">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7 7 .6-5.3 4.7 1.6 7.2L12 17.8 5.7 21.5l1.6-7.2L2 9.6 9 9z" fill="#FFC93C"/></svg>
+          0 bintang
+        </span>
+      </div>
+    </div>
+
+    <!-- Hero: judul + pilih tokoh -->
+    <div class="hero">
+      <div>
+        <h1>Belajar coding jadi petualangan seru!</h1>
+        <p>Selesaikan misi, tulis kode kecil, lihat hasilnya langsung, dan kumpulkan bintang.</p>
+        <a class="btn" href="#jalur">Mulai Petualangan</a>
+      </div>
+
+      <div class="card pickbox">
+        <h3>Pilih tokohmu</h3>
+        <div class="chars">
+          <div class="pick raka" data-karakter="raka">
+            <svg width="88" height="100" viewBox="0 0 96 110" aria-hidden="true"><rect x="22" y="60" width="52" height="46" rx="20" fill="#1F6FE0"/><circle cx="48" cy="38" r="28" fill="#F5C9A0"/><path d="M20 36c0-22 56-22 56 0-10-8-46-8-56 0z" fill="#3B2A20"/><circle cx="38" cy="40" r="3" fill="#1B2A4A"/><circle cx="58" cy="40" r="3" fill="#1B2A4A"/><path d="M40 50q8 7 16 0" stroke="#1B2A4A" stroke-width="3" fill="none"/></svg>
+            Raka
+          </div>
+          <div class="pick sari" data-karakter="sari">
+            <svg width="88" height="100" viewBox="0 0 96 110" aria-hidden="true"><rect x="22" y="60" width="52" height="46" rx="20" fill="#FF8FA3"/><circle cx="48" cy="38" r="28" fill="#E8B48A"/><path d="M18 40c-4-34 64-34 60 0-4-14-12-18-30-18S22 26 18 40z" fill="#1B2A4A"/><circle cx="38" cy="42" r="3" fill="#1B2A4A"/><circle cx="58" cy="42" r="3" fill="#1B2A4A"/><path d="M40 52q8 7 16 0" stroke="#1B2A4A" stroke-width="3" fill="none"/></svg>
+            Sari
+          </div>
+        </div>
+        <p class="catatan">Kamu juga bisa menulis nama sendiri nanti.</p>
+      </div>
+    </div>
+
+    <!-- Pilih jalur -->
+    <section id="jalur" class="jalur">
+      <h2 class="judul-kecil">Pilih jalurmu</h2>
+      <div class="way">
+        <div class="card saran" data-materi="html">
+          <span class="tag">Disarankan untuk pemula</span>
+          <b>HTML</b>
+          Bangun kerangka website, mulai dari judul sampai gambar.
+        </div>
+        <div class="card" data-materi="css">
+          <b>CSS</b>
+          Beri warna, ukuran, dan gaya supaya website terlihat keren.
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section>
+      <h2>Apa itu Funcode?</h2>
+      <p class="teks">Funcode adalah website belajar coding untuk anak dan remaja usia 8 sampai 17 tahun. Materinya pendek, ada pemandu yang menemani, dan setiap materi dijelaskan lewat animasi sebelum kamu mencoba sendiri.</p>
+      <div class="grid atas">
+        <div class="card"><div class="num">1</div><h3>Tonton</h3><p>Animasi singkat menjelaskan satu hal saja.</p></div>
+        <div class="card"><div class="num">2</div><h3>Praktik</h3><p>Tulis kode kecil dan lihat hasilnya langsung.</p></div>
+        <div class="card"><div class="num">3</div><h3>Dapat bintang</h3><p>Jawaban benar menambah bintangmu.</p></div>
+      </div>
+    </section>
+
+    <!-- Keunggulan -->
+    <section>
+      <h2>Kenapa Funcode seru?</h2>
+      <div class="grid atas">
+        <div class="card"><div class="ico" style="background:#FF7A3D">&lt;/&gt;</div><h3>Penjelasan singkat</h3><p>Animasi sekitar 44 detik, tidak membosankan dan tidak bikin pusing.</p></div>
+        <div class="card"><div class="ico" style="background:#2FD6B5">OK</div><h3>Langsung praktik</h3><p>Setelah menonton, anak langsung mencoba dan tahu jawabannya benar atau belum.</p></div>
+        <div class="card"><div class="ico" style="background:#FFD84A">10</div><h3>10 materi dasar</h3><p>Lima materi HTML dan lima materi CSS, dari yang paling mudah.</p></div>
+        <div class="card"><div class="ico" style="background:#FF5C9A">:)</div><h3>Pemandu pilihan</h3><p>Pilih Raka atau Sari sebagai teman belajar.</p></div>
+      </div>
+    </section>
+
+    <!-- Untuk orang tua -->
+    <section>
+      <div class="parent">
+        <h2>Untuk Ayah dan Bunda</h2>
+        <p class="lead">Anak Anda penasaran dengan dunia coding? Funcode membantu mereka mengenal website dengan cara yang ramah dan sesuai ritme mereka sendiri.</p>
+        <div class="grid atas">
+          <div class="card"><h3>Mudah dimulai</h3><p>Tidak perlu akun. Anak bisa langsung belajar.</p></div>
+          <div class="card"><h3>Belajar sendiri</h3><p>Materi pendek, bisa diulang kapan saja.</p></div>
+          <div class="card"><h3>Ditemani pemandu</h3><p>Penjelasan ramah dengan bahasa yang mudah dipahami.</p></div>
+        </div>
+        <a class="btn" href="#jalur">Ajak anak mencoba</a>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer / kontak -->
+  <footer>
+    <div class="wrap footer-isi">
+      <div>
+        <div class="footer-logo">Funcode</div>
+        <div class="footer-ket">Belajar coding jadi petualangan seru.</div>
+      </div>
+      <div>
+        Hubungi kami: <a href="mailto:emailkamu@contoh.com">emailkamu@contoh.com</a>
+        <div class="copy">© 2026 Funcode</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/index-beranda.js"></script>
+</body>
+</html>
