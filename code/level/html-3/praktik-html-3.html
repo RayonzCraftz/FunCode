@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Funcode - HTML Level 3: Praktik Kode</title>
+  <link rel="stylesheet" href="../../../css/style-praktik.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700;800&display=swap">
+  <script src="../../../js/awal.js"></script>
+</head>
+<body data-materi="html" data-nomor="3">
+  <div class="bingkai">
+    <header class="baris-atas">
+      <div class="kiri-atas">
+        <a class="tombol-balik" id="tautan-peta" href="../level.html">← Peta Level</a>
+        <div class="merek">Fun<span>Code</span></div>
+      </div>
+      <div class="papan-skor">
+        <span class="kapsul" id="label-materi">HTML · Praktik 3</span>
+        <span class="kapsul">Level <span id="angka-level">1</span></span>
+        <span class="kapsul">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9" fill="#FFC93C"/>
+          </svg>
+          <span id="angka-bintang">0</span> bintang
+        </span>
+      </div>
+    </header>
+
+    <section class="kartu-misi kotak">
+      <div class="kotak-3d-kecil" id="kotak-3d" aria-hidden="true"></div>
+      <div class="isi-misi">
+        <span class="pita-misi" id="pita-misi">MISI LEVEL 3</span>
+        <h1>Pajang Gambar Nasi Goreng di Menu!</h1>
+        <p id="petunjuk-misi"></p>
+        <div class="deret-cek" id="deret-cek"></div>
+      </div>
+    </section>
+
+    <main class="meja-kerja">
+      <section class="kotak-kerja kotak" id="kotak-ketik">
+        <div class="kepala-kerja">
+          <h2>Papan Ketik HTML</h2>
+          <div class="alat-ketik">
+            <button class="tombol-kecil" id="tombol-bantuan" type="button">💡 Petunjuk</button>
+            <button class="tombol-kecil" id="tombol-ulang-kode" type="button">↺ Ulang Kode</button>
+          </div>
+        </div>
+        <div class="pembungkus-ketik">
+          <pre class="sorotan-ketik" id="sorotan-ketik" aria-hidden="true"></pre>
+          <textarea class="papan-ketik" id="papan-ketik" data-lenis-prevent spellcheck="false" aria-label="Papan ketik kode HTML"></textarea>
+        </div>
+        <div class="baris-aksi">
+          <button class="tombol-utama" id="tombol-periksa" type="button">Cek Jawaban &amp; Ambil Bintang ★</button>
+          <a class="tombol-kedua" id="tombol-tonton-lagi" href="animasi-html-3.html">↺ Tonton Animasi</a>
+        </div>
+        <div class="pesan-balikan" id="pesan-balikan" role="status"></div>
+      </section>
+
+      <section class="kotak-kerja kotak">
+        <div class="kepala-kerja">
+          <h2>Hasil Langsung</h2>
+        </div>
+        <div class="jendela-peramban">
+          <div class="kepala-peramban">
+            <div class="lampu-tiga" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="pita-judul" id="judul-tab-hasil">Menu Restoran Impian</div>
+          </div>
+          <iframe class="layar-hasil" id="layar-hasil" title="Pratinjau hasil kode HTML" sandbox=""></iframe>
+        </div>
+        <div class="kotak-menang sembunyi" id="kotak-menang">
+          <p class="kalimat-menang" id="kalimat-menang">🎉 Hebat! Kamu dapat +1 Bintang!</p>
+          <a class="tombol-utama" id="tombol-ke-peta" href="../level.html">Lanjut ke Peta Level →</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="../../../js/pustaka.js"></script>
+  <script type="module" src="../../../js/Saving-Selection.js"></script>
+  <script type="module" src="../../../js/scroll-halus.js"></script>
+  <script type="module" src="../../../materi/materi-html-3.js"></script>
+  <script type="module" src="../../../js/karakter3d.js"></script>
+  <script type="module" src="../../../js/suara-efek.js"></script>
+  <script type="module" src="../../../js/praktik.js"></script>
+</body>
+</html>
