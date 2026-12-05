@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Funcode - HTML Level 3: Tonton Animasi</title>
+  <link rel="stylesheet" href="../../../css/style-animasi.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700;800&display=swap">
+  <script src="../../../js/awal.js"></script>
+</head>
+<body data-materi="html" data-nomor="3">
+  <div class="bingkai">
+    <header class="baris-atas">
+      <div class="kiri-atas">
+        <a class="tombol-balik" id="tautan-balik" href="../level.html">← Peta Level</a>
+        <div class="merek">Fun<span>Code</span></div>
+      </div>
+      <div class="papan-skor">
+        <span class="kapsul" id="label-materi">HTML · Level 3</span>
+        <span class="kapsul">Level <span id="angka-level">1</span></span>
+        <span class="kapsul">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9" fill="#FFC93C"/>
+          </svg>
+          <span id="angka-bintang">0</span> bintang
+        </span>
+      </div>
+    </header>
+
+    <main class="panggung kotak" aria-label="Pemutar animasi materi HTML Level 3">
+      <div class="judul-adegan">
+        <span class="label-atas" id="label-atas">LEVEL 3 · MENAMBAH GAMBAR MAKANAN</span>
+        <h1 class="judul-besar" id="judul-besar">MENU BELUM ADA FOTONYA!</h1>
+      </div>
+
+      <section class="layar-peraga" aria-live="polite">
+        <div class="peraga-pembuka" id="peraga-pembuka">
+          <div class="menu-tanpa-foto" id="menu-tanpa-foto">
+            <svg viewBox="0 0 320 175" width="305" height="166" aria-label="Papan menu bertuliskan Nasi Goreng tanpa foto">
+              <rect x="24" y="14" width="272" height="148" rx="16" fill="#FFFDF7" stroke="#1B2A4A" stroke-width="4"/>
+              <rect x="42" y="28" width="120" height="114" rx="12" fill="#EAF2FF" stroke="#94A3B8" stroke-width="3" stroke-dasharray="7 5"/>
+              <circle cx="102" cy="76" r="24" fill="#FFFFFF" stroke="#94A3B8" stroke-width="3"/>
+              <text x="102" y="84" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="24" fill="#64748B">?</text>
+              <text x="102" y="124" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="11" fill="#64748B">Belum ada foto!</text>
+              <text x="178" y="58" font-family="Baloo 2, sans-serif" font-weight="800" font-size="18" fill="#1F6FE0">Menu Spesial</text>
+              <text x="178" y="84" font-family="Nunito, sans-serif" font-weight="800" font-size="15" fill="#1B2A4A">Nasi Goreng</text>
+              <line x1="178" y1="100" x2="274" y2="100" stroke="#CBDDF7" stroke-width="4" stroke-linecap="round"/>
+              <line x1="178" y1="114" x2="254" y2="114" stroke="#CBDDF7" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+            <p class="keterangan-peraga-css">Pengunjung baru bisa baca namanya, belum bisa lihat foto makanannya!</p>
+          </div>
+
+          <div class="folder-gambar tersembunyi" id="folder-gambar">
+            <svg viewBox="0 0 320 175" width="305" height="166" aria-label="Folder berisi index.html dan nasi-goreng.jpg bersebelahan">
+              <polygon points="24,26 116,26 132,42 296,42 296,154 24,154" fill="#FFC93C" stroke="#1B2A4A" stroke-width="4" stroke-linejoin="round"/>
+              <rect x="42" y="54" width="106" height="84" rx="10" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3"/>
+              <text x="95" y="92" text-anchor="middle" font-family="Consolas, monospace" font-weight="700" font-size="13" fill="#1F6FE0">&lt;html&gt;</text>
+              <text x="95" y="118" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="12" fill="#1B2A4A">index.html</text>
+              <rect x="172" y="54" width="106" height="84" rx="10" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3"/>
+              <ellipse cx="225" cy="90" rx="26" ry="12" fill="#E8A33D" stroke="#1B2A4A" stroke-width="2"/>
+              <circle cx="234" cy="82" r="7" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="2"/>
+              <circle cx="234" cy="82" r="3" fill="#FFC93C"/>
+              <text x="225" y="122" text-anchor="middle" font-family="Nunito, sans-serif" font-weight="800" font-size="11" fill="#127B63">nasi-goreng.jpg</text>
+            </svg>
+            <p class="keterangan-peraga-css">Simpan file gambar di folder yang sama dekat file HTML, beri nama yang mudah diingat!</p>
+          </div>
+
+          <div class="deret-kartu-tag" id="deret-kartu-tag"></div>
+        </div>
+
+        <div class="peraga-materi tersembunyi" id="peraga-materi">
+          <div class="jendela-peramban" id="jendela-peramban">
+            <div class="kepala-peramban">
+              <div class="lampu-tiga" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div class="pita-judul" id="pita-judul">
+                <span id="teks-judul-tab">Menu Restoran Impian</span>
+              </div>
+            </div>
+            <div class="kanvas-peramban" id="kanvas-peramban">
+              <div class="tampil-h1 tersembunyi" id="tampil-h1">Restoran Impian</div>
+              <div class="tampil-h2 tersembunyi" id="tampil-h2">Menu Spesial: Nasi Goreng</div>
+              <div class="gambar-nasgor tersembunyi" id="gambar-nasgor" aria-label="Foto Nasi Goreng">
+                <svg viewBox="0 0 180 110" width="155" height="95">
+                  <rect x="4" y="4" width="172" height="102" rx="14" fill="#FFF3D6" stroke="#FF8C42" stroke-width="3"/>
+                  <ellipse cx="90" cy="64" rx="58" ry="26" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="3"/>
+                  <ellipse cx="90" cy="58" rx="42" ry="18" fill="#E8A33D"/>
+                  <circle cx="72" cy="52" r="4.5" fill="#B5651D"/>
+                  <circle cx="104" cy="50" r="4.5" fill="#D9382B"/>
+                  <circle cx="88" cy="64" r="4" fill="#2FA84F"/>
+                  <circle cx="108" cy="40" r="14" fill="#FFFFFF" stroke="#1B2A4A" stroke-width="2.5"/>
+                  <circle cx="108" cy="40" r="6.5" fill="#FFC93C"/>
+                </svg>
+              </div>
+              <div class="gambar-rusak-alt tersembunyi" id="gambar-rusak-alt">
+                <svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+                  <rect x="3" y="3" width="30" height="30" rx="6" fill="#FFEAF0" stroke="#C2415C" stroke-width="2.5"/>
+                  <line x1="11" y1="11" x2="25" y2="25" stroke="#C2415C" stroke-width="3" stroke-linecap="round"/>
+                  <line x1="25" y1="11" x2="11" y2="25" stroke="#C2415C" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                <span>alt: <strong>Ini gambar nasi goreng</strong></span>
+              </div>
+              <p class="tampil-p tersembunyi" id="tampil-p">Nasi goreng lezat buatan koki restoran impian!</p>
+              <div class="cap-berhasil tersembunyi" id="cap-berhasil">FOTO JADI!</div>
+            </div>
+          </div>
+
+          <div class="papan-kode" id="papan-kode" aria-label="Contoh kode HTML Level 3"></div>
+        </div>
+
+        <div class="peraga-akhir tersembunyi" id="peraga-akhir">
+          <p class="kalimat-akhir">Yey! Kamu sudah bisa menampilkan gambar makanan pakai <code>&lt;img&gt;</code>, <code>src</code>, dan <code>alt</code>!</p>
+          <div class="deret-tombol-akhir">
+            <button class="tombol-utama" id="tombol-ke-praktik" type="button">Ayo Praktik Pasang Gambar!</button>
+            <button class="tombol-kedua" id="tombol-ulang-akhir" type="button">Tonton Ulang</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panggung-pemandu">
+        <div class="kotak-3d" id="kotak-3d" aria-label="Karakter pemandu 3D"></div>
+        <div class="balon-ucapan">
+          <span class="pita-nama" id="pita-nama">RAFFA</span>
+          <p class="isi-ucapan" id="isi-ucapan">Tekan Putar untuk memulai Level 3!</p>
+        </div>
+      </section>
+
+      <section class="kendali-putar" aria-label="Kontrol pemutar animasi">
+        <div class="baris-kendali">
+          <button class="tombol-putar" id="tombol-putar" type="button">▶ Putar</button>
+          <button class="tombol-putar muda" id="tombol-ulang" type="button" title="Ulang dari awal">↺ Ulang</button>
+          <button class="tombol-putar muda" id="tombol-suara" type="button" aria-pressed="true">🔊 Suara: Aktif</button>
+          <input class="geser-waktu" id="geser-waktu" type="range" min="0" max="76.96" step="0.1" value="0" aria-label="Posisi waktu animasi">
+          <span class="angka-waktu" id="angka-waktu">0:00 / 1:16</span>
+        </div>
+        <div class="deret-bab" id="deret-bab" aria-label="Lompat ke bagian"></div>
+        <p class="keterangan-suara" id="keterangan-suara"></p>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="../../../js/pustaka.js"></script>
+  <script type="module" src="../../../js/Saving-Selection.js"></script>
+  <script type="module" src="../../../js/scroll-halus.js"></script>
+  <script type="module" src="../../../materi/materi-html-3.js"></script>
+  <script type="module" src="../../../js/karakter3d.js"></script>
+  <script type="module" src="../../../js/suara-efek.js"></script>
+  <script type="module" src="../../../js/animasi.js"></script>
+</body>
+</html>

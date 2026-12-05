@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Funcode - Peta Level</title>
+  <link rel="stylesheet" href="../../css/style-level.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700;800&display=swap">
+  <script src="../../js/awal.js"></script>
+</head>
+<body>
+  <div class="bingkai">
+    <header class="baris-atas">
+      <div class="kiri-atas">
+        <a class="tombol-balik" href="../beranda/index-beranda.html">← Beranda</a>
+        <div class="merek">Fun<span>Code</span></div>
+      </div>
+      <div class="papan-skor">
+        <span class="kapsul">Level <span id="angka-level">1</span></span>
+        <span class="kapsul">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <polygon points="12,2 15,9 22,9 16,14 18,21 12,17 6,21 8,14 2,9 9,9" fill="#FFC93C"/>
+          </svg>
+          <span id="angka-bintang">0</span> bintang
+        </span>
+      </div>
+    </header>
+
+    <section class="kotak kartu-sapaan">
+      <div class="bingkai-tokoh" id="bingkai-tokoh" aria-hidden="true"></div>
+      <div class="isi-sapaan">
+        <h1 id="judul-sapaan">Peta Petualangan</h1>
+        <p id="kalimat-sapaan">Menyiapkan peta belajar dan temanmu...</p>
+      </div>
+    </section>
+
+    <section class="baris-jalur">
+      <div class="pilihan-tab" role="tablist" aria-label="Pilih jalur materi">
+        <button class="tombol-tab" id="tab-html" type="button" data-jalur="html" role="tab">Jalur HTML</button>
+        <button class="tombol-tab" id="tab-css" type="button" data-jalur="css" role="tab">Jalur CSS</button>
+      </div>
+      <div class="meteran-jalur">
+        <span id="teks-progres-jalur">0 dari 5 level selesai</span>
+        <div class="rel-progres" aria-hidden="true">
+          <div class="isi-progres" id="isi-progres"></div>
+        </div>
+      </div>
+    </section>
+
+    <main class="tumpukan-level" id="tumpukan-level" aria-label="Daftar level materi"></main>
+
+    <footer class="kaki-level">
+      <button class="tombol-ulang-progres" id="tombol-ulang-progres" type="button">Ulang Progres dari Awal</button>
+      <span class="info-ulang" id="info-ulang" role="status"></span>
+    </footer>
+  </div>
+
+  <script type="module" src="../../js/pustaka.js"></script>
+  <script type="module" src="../../js/Saving-Selection.js"></script>
+  <script type="module" src="../../js/scroll-halus.js"></script>
+  <script type="module" src="../../js/karakter3d.js"></script>
+  <script type="module" src="../../js/level.js"></script>
+</body>
+</html>
