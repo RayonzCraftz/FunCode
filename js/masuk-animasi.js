@@ -1,0 +1,10 @@
+import './pustaka.js';
+import './Saving-Selection.js';
+import './scroll-halus.js';
+import '../materi/materi-html-1.js';
+import '../materi/materi-html-2.js';
+import '../materi/materi-html-3.js';
+import '../materi/materi-css-1.js';
+import './karakter3d.js';
+import './suara-efek.js';
+import './animasi.js';
