@@ -114,6 +114,3 @@ FunCode/
 
 ---
 
-## Catatan Upload ke GitHub
-
-Jangan mengunggah folder `node_modules/` dan `dist/` ke repository GitHub karena ukurannya besar dan bisa dibuat ulang secara otomatis lewat `npm.cmd install` dan `npm.cmd run build`. Pastikan keduanya sudah tercantum di dalam file `.gitignore`.
