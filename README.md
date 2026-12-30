@@ -1,4 +1,4 @@
-# FunCode — Belajar Coding HTML & CSS untuk Anak
+# FunCode - PLATFORM LITTLE CODERS
 
 FunCode adalah platform pembelajaran coding interaktif berbahasa Indonesia yang dirancang khusus untuk anak-anak. Dengan pemandu karakter 3D (**Raffa** dan **Fania**), animasi yang tersinkronisasi dengan narasi suara, serta papan praktik *live preview*, anak-anak dapat belajar dasar-dasar **HTML** dan **CSS** dengan cara yang seru dan mudah dipahami.
 
